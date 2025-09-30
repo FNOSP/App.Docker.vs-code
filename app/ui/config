@@ -1,0 +1,12 @@
+{
+    ".url": {
+        "vs-code.Application": {
+            "title": "VS Code",
+            "icon": "images/icon_{0}.png",
+            "type": "url",
+            "protocol": "http",
+            "port": "5333",
+            "allUsers": false
+        }
+    }
+}

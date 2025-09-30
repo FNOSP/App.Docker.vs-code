@@ -1,0 +1,46 @@
+[
+    {
+        "stepTitle": "欢迎安装",
+        "items": [
+            {
+                "type": "tips",
+                "helpText": "在开始使用前，请确保您知晓并了解相关开源项目协议及条款。"
+            },
+            {
+                "type": "tips",
+                "helpText": "请访问<a target=\"_blank\" href=\"https://github.com/coder/code-server\">Github项目地址</a> 了解项目信息及开源协议。"
+            },
+            {
+                "type": "switch",
+                "field": "agree_terms",
+                "label": "我已知晓并同意遵守上述开源项目相关协议及服务条款",
+                "rules": [
+                    {
+                        "required": true,
+                        "message": "请勾选《我已知晓并同意遵守上述开源项目相关协议及服务条款》"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "stepTitle": "初始化",
+        "items": [
+	    {
+                "type": "tips",
+                "helpText": "若使用自定义端口，安装后请到应用设置内进行修改"
+            },
+            {
+                "type": "text",
+                "field": "server_port",
+                "label": "服务端口",
+		"initValue": "5333"
+            },
+            {
+                "type": "password",
+                "field": "admin_password",
+                "label": "访问密码"
+            }
+        ]
+    }
+]
