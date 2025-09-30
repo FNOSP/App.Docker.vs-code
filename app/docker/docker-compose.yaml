@@ -8,8 +8,8 @@ services:
     ports:
       - "${server_port}:8080"    # 端口如果冲突请修改冒号前面的端口号，冒号后面的不要改。
     volumes:
-      - "./.config:/home/coder/.config"  # 配置文件路径
-      - "./project:/home/coder/project"  # 项目路径
+      - "/var/apps/vs-code/shares/.config:/home/coder/.config"  # 配置文件路径
+      - "/var/apps/vs-code/shares/project:/home/coder/project"  # 项目路径
     environment:
       - PASSWORD=${admin_password}                #登陆密码修改成你自己的密码
       - TZ=Asia/Shanghai
