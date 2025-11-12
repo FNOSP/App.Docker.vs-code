@@ -8,7 +8,7 @@
 
 ### **应用简介：**
 
-运行在浏览器上的VSCode，项目地址：code-server
+运行在浏览器上的VSCode，原项目地址：**[code-server](https://github.com/coder/code-server/discussions)**
 
 自VSCode发布以来，VSCode就受到了广大程序员的青睐。VSCode丰富的插件能够满足使用者各色各样的需求。
 但VSCode使用受限于图形化界面的需求，只能安装在客户端而不能安装在服务器上。
