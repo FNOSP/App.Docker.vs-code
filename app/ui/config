@@ -1,12 +1,23 @@
 {
     ".url": {
-        "vs-code.Application": {
-            "title": "VS Code",
+        "vs-code.main": {
+            "title": "VS Code桌面版",
             "icon": "images/icon_{0}.png",
+            "type": "iframe",
+            "url": "/cgi/ThirdParty/vs-code/index.cgi/",
+            "allUsers": true
+        },
+        "vs-code.Application": {
+            "title": "VS Code外链版",
+            "icon": "images/code_icon_{0}.png",
             "type": "url",
             "protocol": "http",
             "port": "5333",
+            "url": "/",
             "allUsers": false
         }
     }
 }
+
+
+            
